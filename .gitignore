@@ -1,0 +1,10 @@
+# Build artifacts
+build/
+*.app
+*.dmg
+
+# Signing scratch
+/tmp/ch_signing/
+
+# macOS
+.DS_Store
